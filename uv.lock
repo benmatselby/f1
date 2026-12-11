@@ -303,7 +303,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.5.1" },
-    { name = "fastf1", specifier = ">=3.9.2" },
+    { name = "fastf1", specifier = ">=3.10.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -316,7 +316,7 @@ dev = [
 
 [[package]]
 name = "fastf1"
-version = "3.9.2"
+version = "3.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -335,9 +335,9 @@ dependencies = [
     { name = "timple" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c3/89/7b2335260dba3cf7ca86d7216b8cb4a72fb2ca42f59f2fd41bd31fd803d6/fastf1-3.9.2.tar.gz", hash = "sha256:cf7fb6bae88b7c0a83bacfe44b8a85be05259dc5a5407c4ce3ddd65836535466", size = 146756, upload-time = "2026-11-02T20:20:01.79Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7e/4f/89fce14cbbafc5680f7994ad0c60f2891ea4f7e41d865bb7815f15540c7a/fastf1-3.10.0.tar.gz", hash = "sha256:e3cb9683c657b460204008c03bb4381b6c0f20c06c77ee8df26c2ba7782da00c", size = 147337, upload-time = "2026-11-28T19:41:25.153Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/50/792ea395a86acfc11cc8674958627d6fa73b23c1dd994460b4f8b329fd18/fastf1-3.9.2-py3-none-any.whl", hash = "sha256:2515020d6b39b910d5339434ccdbcfffde8e0dfee035e9652cef06ccdca54da9", size = 149141, upload-time = "2026-11-02T20:20:00.323Z" },
+    { url = "https://files.pythonhosted.org/packages/07/24/fa6b55e94a33353cb0ba2c219c845d5a8f0c4e57dd456c2061e33d6b4365/fastf1-3.10.0-py3-none-any.whl", hash = "sha256:db9f3de27c841d13b095fc79c312e3dc05ac442cae56e2ec9a4823fa49cc8c41", size = 149635, upload-time = "2026-11-28T19:41:24.214Z" },
 ]
 
 [[package]]
